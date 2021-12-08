@@ -22,6 +22,8 @@ this is function `b`
 public func b(param1: String) 
 ```
 
+  - @param param1: string param
+
 #### Parameters
 
-  - param1: string param1 @param param1: string param
+  - param1: string param1
