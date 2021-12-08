@@ -6,6 +6,14 @@ A class
 public class A 
 ```
 
+## Properties
+
+### `name`
+
+``` swift
+public var name: String = "name"  
+```
+
 ## Methods
 
 ### `a()`
@@ -16,7 +24,7 @@ public func a()
 
 ### `b(param1:)`
 
-this is function `b`
+This is function `b`
 
 ``` swift
 public func b(param1: String) 
