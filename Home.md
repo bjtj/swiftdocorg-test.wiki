@@ -24,4 +24,4 @@ public func b(param1: String)
 
 #### Parameters
 
-  - param1: string param1 @param param1 string param
+  - param1: string param1 @param param1: string param
